@@ -26,3 +26,5 @@ The delay, length limit, default cause and message wording can all be changed in
 | `/dn reload` | `deathnote.command.reload` | operators |
 
 To let someone who isn't an operator hand out the notebook, give them `deathnote.command.random`. With LuckPerms, for example, that's `/lp user <name> permission set deathnote.command.random true`.
+
+**Note that this plugin made by AI**
